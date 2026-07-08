@@ -1,0 +1,6 @@
+{
+  "name": "Email Harvesting & Reconnaissance Tool",
+  "description": "Ethical OSINT email intelligence and domain reconnaissance tool for authorized security testing and education.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
